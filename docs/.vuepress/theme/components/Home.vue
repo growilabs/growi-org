@@ -545,6 +545,17 @@ footer p a {
   color: var.$info;
 }
 
+// Links rendered via v-html (e.g. JOIN US) don't get the scoped attribute,
+// so apply the footer link color explicitly.
+#footer-widgets ::v-deep a {
+  color: var.$footer-color;
+  text-decoration: underline;
+
+  &:hover {
+    color: var.$white;
+  }
+}
+
 ::v-deep img[width][height] {
   height: auto;
 }
