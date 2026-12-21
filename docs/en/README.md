@@ -30,7 +30,7 @@ links:
 sections:
   introduction:
     title: Open Source GROWI
-    text: GROWI.cloud is open software developed by GROWI, Inc. <br class="d-none d-md-block" /> And released under MIT license.
+    text: GROWI is open source software developed by GROWI, Inc. <br class="d-none d-md-block" /> and released under the MIT license.
   community:
     title: Community-support
     text: We are accepting questions, request and bug reports on our GitHub or Slack.
@@ -108,7 +108,7 @@ sections:
     button_text: Here is more details
   joinus:
     title: JOIN US
-    descriptions: GROWI is open source software developed by <a href="https://growi.co.jp" target="_blank">GROWI, Inc</a> . and released under the MIT license. We are looking for contributors who can help with development and interns who want to develop. <br/> First join Slack and feel free to talk to the GROWI members.
+    descriptions: GROWI is open source software developed by <a href="https://growi.co.jp" target="_blank">GROWI, Inc.</a> and released under the MIT license. We are looking for contributors who can help with development and interns who want to develop. <br/> First join Slack and feel free to talk to the GROWI members.
   contact_us:
     address: Takadanobaba Access 10F, 2-20-15 Nishiwaseda, <br /> Shinjuku-ku, Tokyo, Japan
     email: contact@growi.co.jp
